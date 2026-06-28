@@ -1,0 +1,11 @@
+openai==2.3.0
+langchain-core==0.3.79
+langchain-community==0.3.31
+sentence-transformers==5.1.1
+langchain-huggingface==0.3.1
+langchain-experimental==0.3.4
+langchainhub==0.1.21
+langchain-openai==0.3.35
+langgraph==0.6.8
+python-dotenv # To load .env file
+gradio
